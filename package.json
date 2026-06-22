@@ -5,10 +5,10 @@
   "keywords": ["passport", "gowalla", "auth", "authn", "authentication", "identity"],
   "repository": {
     "type": "git",
-    "url": "git://github.com/jaredhanson/passport-gowalla.git"
+    "url": "https://github.com/jaredhanson/passport-gowalla.git"
   },
   "bugs": {
-    "url": "http://github.com/jaredhanson/passport-gowalla/issues"
+    "url": "https://github.com/jaredhanson/passport-gowalla/issues"
   },
   "author": {
     "name": "Jared Hanson",
